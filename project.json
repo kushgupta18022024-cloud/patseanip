@@ -1,0 +1,31 @@
+{
+  "overview": "PatseanIP is a professional Patent and Trademark Services website for a boutique IP research firm founded in 2019 by Kunal Gupta. The site showcases litigation-grade IP research services including patent invalidation, freedom-to-operate, trademark filing, and patent defense, with full team profiles, testimonials, awards, and an integrated payment system.",
+  "features": [
+    "Homepage with animated service counters and hero section",
+    "Patent Services section with 9 clickable service cards",
+    "Patent Defense section with 6 defense strategy pages",
+    "Trademark Services section with dropdown navigation",
+    "About page with tabbed sections (Introduction, Expertise, Tech Domains, Team)",
+    "Team profiles with bios (Kunal Gupta, Shikha Gupta, Simon John)",
+    "4 clickable testimonials with detail pages",
+    "Awards page with BIZZ Award visuals",
+    "Contact page with India/USA addresses and appointment booking",
+    "PayPal payment integration with service selection",
+    "Pricing reference table",
+    "SEO optimization with schema markup, meta tags, and structured data",
+    "Mobile-responsive design with hamburger navigation",
+    "WhatsApp floating button and Book Consultation CTA",
+    "Social media footer links"
+  ],
+  "category": "professional-services",
+  "tags": [
+    "patent",
+    "trademark",
+    "ip-research",
+    "legal-services",
+    "seo",
+    "professional",
+    "consulting"
+  ],
+  "last_updated": "2026-05-04T16:39:37.409Z"
+}

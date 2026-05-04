@@ -1,0 +1,22 @@
+// Version: 1.0.0
+type Inquiry__397953515 =
+  {
+    email : Text;
+    id : Nat;
+    message : Text;
+    name : Text;
+    phone : Text;
+    service : Text;
+    timestamp : Int
+  };
+type Nat__490723111 = Nat__920180692;
+type Nat__920180692 = Nat;
+actor {
+  stable inquiries :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?Inquiry__397953515]];
+      var elementIndex : Nat__490723111
+    };
+  stable nextId : {var val : Nat}
+};

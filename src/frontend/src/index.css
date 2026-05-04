@@ -1,0 +1,160 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --font-display: "Space Grotesk", sans-serif;
+    --font-body: "General Sans", sans-serif;
+    --font-mono: "JetBrains Mono", monospace;
+    --radius: 0.625rem;
+
+    --background: 0.13 0.022 250;
+    --foreground: 0.92 0.012 250;
+    --card: 0.17 0.025 250;
+    --card-foreground: 0.92 0.012 250;
+    --popover: 0.18 0.025 250;
+    --popover-foreground: 0.92 0.012 250;
+
+    --primary: 0.72 0.18 70;
+    --primary-foreground: 0.13 0.022 70;
+
+    --secondary: 0.22 0.02 250;
+    --secondary-foreground: 0.85 0.012 250;
+    --muted: 0.25 0.02 250;
+    --muted-foreground: 0.55 0.01 250;
+
+    --accent: 0.68 0.14 40;
+    --accent-foreground: 0.13 0.022 40;
+
+    --destructive: 0.55 0.22 25;
+    --destructive-foreground: 0.92 0.012 25;
+
+    --border: 0.28 0.025 250;
+    --input: 0.28 0.025 250;
+    --ring: 0.72 0.18 70;
+
+    --chart-1: 0.72 0.18 70;
+    --chart-2: 0.65 0.15 160;
+    --chart-3: 0.58 0.16 200;
+    --chart-4: 0.68 0.14 40;
+    --chart-5: 0.55 0.18 25;
+
+    --sidebar: 0.17 0.025 250;
+    --sidebar-foreground: 0.92 0.012 250;
+    --sidebar-primary: 0.72 0.18 70;
+    --sidebar-primary-foreground: 0.13 0.022 70;
+    --sidebar-accent: 0.25 0.02 250;
+    --sidebar-accent-foreground: 0.85 0.012 250;
+    --sidebar-border: 0.28 0.025 250;
+    --sidebar-ring: 0.72 0.18 70;
+  }
+
+  .dark {
+    --background: 0.13 0.022 250;
+    --foreground: 0.92 0.012 250;
+    --card: 0.17 0.025 250;
+    --card-foreground: 0.92 0.012 250;
+    --popover: 0.18 0.025 250;
+    --popover-foreground: 0.92 0.012 250;
+
+    --primary: 0.72 0.18 70;
+    --primary-foreground: 0.13 0.022 70;
+
+    --secondary: 0.22 0.02 250;
+    --secondary-foreground: 0.85 0.012 250;
+    --muted: 0.25 0.02 250;
+    --muted-foreground: 0.55 0.01 250;
+
+    --accent: 0.68 0.14 40;
+    --accent-foreground: 0.13 0.022 40;
+
+    --destructive: 0.55 0.22 25;
+    --destructive-foreground: 0.92 0.012 25;
+
+    --border: 0.28 0.025 250;
+    --input: 0.28 0.025 250;
+    --ring: 0.72 0.18 70;
+
+    --chart-1: 0.72 0.18 70;
+    --chart-2: 0.65 0.15 160;
+    --chart-3: 0.58 0.16 200;
+    --chart-4: 0.68 0.14 40;
+    --chart-5: 0.55 0.18 25;
+
+    --sidebar: 0.17 0.025 250;
+    --sidebar-foreground: 0.92 0.012 250;
+    --sidebar-primary: 0.72 0.18 70;
+    --sidebar-primary-foreground: 0.13 0.022 70;
+    --sidebar-accent: 0.25 0.02 250;
+    --sidebar-accent-foreground: 0.85 0.012 250;
+    --sidebar-border: 0.28 0.025 250;
+    --sidebar-ring: 0.72 0.18 70;
+  }
+
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-body antialiased;
+  }
+}
+
+@font-face {
+  font-family: "Space Grotesk";
+  src: url("/assets/fonts/SpaceGrotesk.woff2") format("woff2");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "General Sans";
+  src: url("/assets/fonts/GeneralSans.woff2") format("woff2");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "JetBrains Mono";
+  src: url("/assets/fonts/JetBrainsMono.woff2") format("woff2");
+  font-display: swap;
+}
+@layer utilities {
+  .text-hero {
+    font-size: 3.5rem;
+    line-height: 1.1;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    font-family: var(--font-display);
+  }
+
+  .text-section-title {
+    font-size: 2.5rem;
+    line-height: 1.2;
+    font-weight: 700;
+    font-family: var(--font-display);
+  }
+
+  .text-accent-gold {
+    color: oklch(var(--primary));
+  }
+
+  .underline-accent {
+    position: relative;
+    display: inline-block;
+    border-bottom: 2px solid oklch(var(--primary));
+    padding-bottom: 2px;
+  }
+
+  .bg-card-elevated {
+    background-color: oklch(var(--card));
+    border: 1px solid oklch(var(--border) / 0.5);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  }
+
+  .counter-animate {
+    @apply transition-all duration-500 ease-out;
+  }
+
+  .transition-smooth {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+}

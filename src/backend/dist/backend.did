@@ -1,0 +1,20 @@
+type SubmitResult = 
+ variant {
+   err: text;
+   ok: nat;
+ };
+type Inquiry = 
+ record {
+   email: text;
+   id: nat;
+   message: text;
+   name: text;
+   phone: text;
+   "service": text;
+   timestamp: int;
+ };
+service : {
+  getInquiries: () -> (vec Inquiry) query;
+  submitInquiry: (name: text, email: text, phone: text, "service": text,
+   message: text) -> (SubmitResult);
+}
